@@ -13,3 +13,13 @@ Paketi ROS 2 çalışma alanınızın `src` dizinine kopyaladıktan sonra derley
 cd ~/ros2_ws
 colcon build --packages-select yildiz_py
 source install/setup.bash
+
+## Ekran Görüntüleri
+
+### Kenar 4.0
+![Kenar 4.0](yildiz_kenar4.png)
+![Kenar 4.0 Kod](yildiz_kenar4kod.png)
+
+### Kenar 5.0
+![Kenar 5.0](yildiz_kenar5.png)
+![Kenar 5.0 Kod](yildiz_kenar5kod.png)
