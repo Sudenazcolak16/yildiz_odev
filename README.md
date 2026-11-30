@@ -23,3 +23,15 @@ source install/setup.bash
 ### Kenar 5.0
 ![Kenar 5.0](yildiz_kenar5.png)
 ![Kenar 5.0 Kod](yildiz_kenar5kod.png)
+
+```
+
+## Ekran Görüntüleri
+
+### Kenar 4.0
+![Kenar 4.0](yildiz_kenar4.png)
+![Kenar 4.0 Kod](yildiz_kenar4kod.png)
+
+### Kenar 5.0
+![Kenar 5.0](yildiz_kenar5.png)
+![Kenar 5.0 Kod](yildiz_kenar5kod.png)
